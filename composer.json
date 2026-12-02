@@ -1,0 +1,25 @@
+{
+    "name": "iconify-set/material-symbols",
+    "description": "Material Symbols from Iconify: a PHP enum of every icon name, plus the set's Iconify JSON data.",
+    "type": "iconify-set",
+    "keywords": [
+        "iconify",
+        "icons",
+        "enum",
+        "material-symbols"
+    ],
+    "homepage": "https://github.com/abetwothree/iconify-sets",
+    "license": "Apache-2.0",
+    "support": {
+        "issues": "https://github.com/abetwothree/iconify-sets/issues",
+        "source": "https://github.com/iconify-set/material-symbols"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "IconifySet\\": "src/"
+        }
+    }
+}
