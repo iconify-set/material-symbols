@@ -47,7 +47,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `material-symbols` |
-| Icons | 15,806 |
+| Icons | 15,816 |
 | Deprecated icons | 714 (hidden by Iconify, still rendered) |
 | Author | [Google](https://github.com/google/material-design-icons) |
 | License | [Apache 2.0](https://github.com/google/material-design-icons/blob/master/LICENSE) (`Apache-2.0`) |

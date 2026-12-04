@@ -14497,6 +14497,24 @@ enum MaterialSymbols: string
     /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen */
     case ChessQueen = 'material-symbols:chess-queen';
 
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-off */
+    case ChessQueenOff = 'material-symbols:chess-queen-off';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-off-outline */
+    case ChessQueenOffOutline = 'material-symbols:chess-queen-off-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-off-outline-rounded */
+    case ChessQueenOffOutlineRounded = 'material-symbols:chess-queen-off-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-off-outline-sharp */
+    case ChessQueenOffOutlineSharp = 'material-symbols:chess-queen-off-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-off-rounded */
+    case ChessQueenOffRounded = 'material-symbols:chess-queen-off-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-off-sharp */
+    case ChessQueenOffSharp = 'material-symbols:chess-queen-off-sharp';
+
     /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:chess-queen-outline */
     case ChessQueenOutline = 'material-symbols:chess-queen-outline';
 
@@ -40218,6 +40236,24 @@ enum MaterialSymbols: string
 
     /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-asterisk-sharp */
     case MailAsteriskSharp = 'material-symbols:mail-asterisk-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-gear */
+    case MailGear = 'material-symbols:mail-gear';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-gear-outline */
+    case MailGearOutline = 'material-symbols:mail-gear-outline';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-gear-outline-rounded */
+    case MailGearOutlineRounded = 'material-symbols:mail-gear-outline-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-gear-outline-sharp */
+    case MailGearOutlineSharp = 'material-symbols:mail-gear-outline-sharp';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-gear-rounded */
+    case MailGearRounded = 'material-symbols:mail-gear-rounded';
+
+    /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-gear-sharp */
+    case MailGearSharp = 'material-symbols:mail-gear-sharp';
 
     /** @see https://icones.js.org/collection/material-symbols?icon=material-symbols:mail-lock */
     case MailLock = 'material-symbols:mail-lock';
